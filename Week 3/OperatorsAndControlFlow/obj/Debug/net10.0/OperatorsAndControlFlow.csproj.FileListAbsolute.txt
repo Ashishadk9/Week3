@@ -1,0 +1,14 @@
+/Users/aashishadhikari/Desktop/c#/Week 3/OperatorsAndControlFlow/bin/Debug/net10.0/OperatorsAndControlFlow
+/Users/aashishadhikari/Desktop/c#/Week 3/OperatorsAndControlFlow/bin/Debug/net10.0/OperatorsAndControlFlow.deps.json
+/Users/aashishadhikari/Desktop/c#/Week 3/OperatorsAndControlFlow/bin/Debug/net10.0/OperatorsAndControlFlow.runtimeconfig.json
+/Users/aashishadhikari/Desktop/c#/Week 3/OperatorsAndControlFlow/bin/Debug/net10.0/OperatorsAndControlFlow.dll
+/Users/aashishadhikari/Desktop/c#/Week 3/OperatorsAndControlFlow/bin/Debug/net10.0/OperatorsAndControlFlow.pdb
+/Users/aashishadhikari/Desktop/c#/Week 3/OperatorsAndControlFlow/obj/Debug/net10.0/OperatorsAndControlFlow.GeneratedMSBuildEditorConfig.editorconfig
+/Users/aashishadhikari/Desktop/c#/Week 3/OperatorsAndControlFlow/obj/Debug/net10.0/OperatorsAndControlFlow.AssemblyInfoInputs.cache
+/Users/aashishadhikari/Desktop/c#/Week 3/OperatorsAndControlFlow/obj/Debug/net10.0/OperatorsAndControlFlow.AssemblyInfo.cs
+/Users/aashishadhikari/Desktop/c#/Week 3/OperatorsAndControlFlow/obj/Debug/net10.0/OperatorsAndControlFlow.csproj.CoreCompileInputs.cache
+/Users/aashishadhikari/Desktop/c#/Week 3/OperatorsAndControlFlow/obj/Debug/net10.0/OperatorsAndControlFlow.dll
+/Users/aashishadhikari/Desktop/c#/Week 3/OperatorsAndControlFlow/obj/Debug/net10.0/refint/OperatorsAndControlFlow.dll
+/Users/aashishadhikari/Desktop/c#/Week 3/OperatorsAndControlFlow/obj/Debug/net10.0/OperatorsAndControlFlow.pdb
+/Users/aashishadhikari/Desktop/c#/Week 3/OperatorsAndControlFlow/obj/Debug/net10.0/OperatorsAndControlFlow.genruntimeconfig.cache
+/Users/aashishadhikari/Desktop/c#/Week 3/OperatorsAndControlFlow/obj/Debug/net10.0/ref/OperatorsAndControlFlow.dll
